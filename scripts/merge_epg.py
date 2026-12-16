@@ -7,7 +7,7 @@ from pathlib import Path
 SOURCES = [
     ("Croatia", "https://www.open-epg.com/files/croatia.xml.gz"),
     ("Bosnia", "https://www.open-epg.com/files/bosnia.xml.gz"),
-    ("Serbia", "https://www.open-epg.com/files/serbia1.xml.gz"),
+    ("Serbia", "https://www.open-epg.com/files/serbia.xml.gz"),
     ("Argentina", "https://www.open-epg.com/files/argentina.xml.gz"),
     ("Brazil 1", "https://www.open-epg.com/files/brazil1.xml.gz"),
     ("Brazil 2", "https://www.open-epg.com/files/brazil2.xml.gz"),
